@@ -1,0 +1,9 @@
+import { io } from "socket.io-client";
+
+const socket = io(import.meta.env.VITE_SOCKET_URL || window.location.origin, {
+  path: "/socket.io/",
+  withCredentials: true,
+  autoConnect: false,
+});
+
+export default socket;
