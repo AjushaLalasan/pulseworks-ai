@@ -11,6 +11,9 @@ jobs:
     name: Jest and Supertest Tests
     runs-on: ubuntu-latest
 
+    env:
+      JWT_SECRET: ${{ secrets.JWT_SECRET }}
+
     defaults:
       run:
         working-directory: pulseworks-ai-backend
