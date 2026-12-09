@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "C:\\Users\\Lenovo\\Desktop\\MERN\\programs\\demo11_pulseworks-ai-backend-security\\logs\\.863e620a22f67ed639234ebea81dae1dcf960697-audit.json",
+    "files": [
+        {
+            "date": 1796665770439,
+            "name": "C:\\Users\\Lenovo\\Desktop\\MERN\\programs\\demo11_pulseworks-ai-backend-security\\logs\\exceptions-2026-12-07.log",
+            "hash": "0f6cdc90b48624b599faecb355bac7919866e8c81fa94acbe034daeb84b008ce"
+        },
+        {
+            "date": 1796701880240,
+            "name": "C:\\Users\\Lenovo\\Desktop\\MERN\\programs\\demo11_pulseworks-ai-backend-security\\logs\\exceptions-2026-12-08.log",
+            "hash": "5bffaae1b50ae40cb0dcbb12b2e9fbd02194ecd651258b2c7f8c911874c61718"
+        }
+    ],
+    "hashType": "sha256"
+}

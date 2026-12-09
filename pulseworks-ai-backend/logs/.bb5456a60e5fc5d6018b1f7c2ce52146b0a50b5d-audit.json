@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "C:\\Users\\Lenovo\\Desktop\\pulseworks\\pulseworks-ai-backend\\logs\\.bb5456a60e5fc5d6018b1f7c2ce52146b0a50b5d-audit.json",
+    "files": [
+        {
+            "date": 1796743465023,
+            "name": "C:\\Users\\Lenovo\\Desktop\\pulseworks\\pulseworks-ai-backend\\logs\\exceptions-2026-12-08.log",
+            "hash": "1316b0935d91324936d76dc46225cf76f8f1ed81086ce11ce3f207f129aa983f"
+        }
+    ],
+    "hashType": "sha256"
+}
